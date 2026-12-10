@@ -1,0 +1,16 @@
+{
+  "name": "holiday-trivia",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Holiday Trivia: answer form and awards ceremony, scored in a Google Sheet",
+  "scripts": {
+    "build": "node scripts/build-questions.js && node scripts/build-apps-script.js",
+    "dev": "node dev/server.js",
+    "fetch-clips": "bash scripts/fetch-clips.sh",
+    "test": "node test/run.js && node test/appsscript-sim.js",
+    "test:e2e": "node test/e2e.js"
+  },
+  "devDependencies": {
+    "playwright": "*"
+  }
+}

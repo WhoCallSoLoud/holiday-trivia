@@ -1,0 +1,769 @@
+{
+  "rounds": [
+    {
+      "id": "santa-lore",
+      "name": "Santa Lore",
+      "color": "#C41311",
+      "fg": "#F5EBD7",
+      "number": 1,
+      "award": {
+        "name": "Santa's Right-Hand Elf",
+        "points": 20
+      },
+      "questions": [
+        {
+          "id": "r1q1",
+          "type": "text",
+          "prompt": "Which singing cowboy had the first hit recording of \"Rudolph the Red-Nosed Reindeer\" in 1949?",
+          "points": 1,
+          "answer": "Gene Autry",
+          "accept": [
+            "Autry"
+          ]
+        },
+        {
+          "id": "r1q2",
+          "type": "text",
+          "prompt": "How many reindeer pull the sleigh in the 1823 poem \"A Visit from St. Nicholas\"?",
+          "points": 1,
+          "answer": "Eight",
+          "accept": [
+            "8"
+          ],
+          "bonus": {
+            "prompt": "Which two reindeer have names meaning \"thunder\" and \"lightning\"?",
+            "answer": "Donner and Blitzen",
+            "points": 0.5,
+            "accept": [
+              "Donner Blitzen",
+              "Donder and Blitzen"
+            ]
+          }
+        },
+        {
+          "id": "r1q3",
+          "type": "text",
+          "prompt": "Saint Nicholas lived in the 4th century in what is now which country?",
+          "points": 1,
+          "answer": "Turkey",
+          "bonus": {
+            "prompt": "In which town, where he served as bishop?",
+            "answer": "Myra",
+            "points": 0.5,
+            "note": "modern Demre",
+            "accept": [
+              "Demre"
+            ]
+          }
+        },
+        {
+          "id": "r1q4",
+          "type": "choice",
+          "prompt": "How did the NORAD tradition of the \"Santa Flight Tracker\" begin?",
+          "points": 1,
+          "options": [
+            "A pilot's radio prank was broadcast nationwide",
+            "Congress funded it as a morale program during World War II",
+            "A department store ad misprinted a phone number, sending children's calls to a military hotline",
+            "The Secretary of Defense set it up after his son asked whether Santa could be seen by RADAR"
+          ],
+          "answer": "C",
+          "note": "A 1955 Sears ad misprinted the number."
+        },
+        {
+          "id": "r1q5",
+          "type": "text",
+          "prompt": "In Dutch tradition, Sinterklaas arrives each year by steamboat from which country?",
+          "points": 1,
+          "answer": "Spain"
+        },
+        {
+          "id": "r1q6",
+          "type": "choice",
+          "prompt": "Who won the Best Supporting Actor Oscar for playing Kris Kringle in the 1947 film *Miracle on 34th Street*?",
+          "points": 1,
+          "options": [
+            "Charles Coburn",
+            "Edmund Gwenn",
+            "Claude Rains",
+            "Thomas Mitchell"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "id": "cold-hard-facts",
+      "name": "Cold Hard Facts",
+      "color": "#A9C7D6",
+      "fg": "#390C1E",
+      "number": 2,
+      "award": {
+        "name": "Snow-It-All",
+        "points": 20
+      },
+      "questions": [
+        {
+          "id": "r2q1",
+          "type": "choice",
+          "prompt": "Poinsettias, the classic Christmas plant, are native to which country?",
+          "points": 1,
+          "options": [
+            "Mexico",
+            "Brazil",
+            "Norway",
+            "Italy"
+          ],
+          "answer": "A",
+          "bonus": {
+            "prompt": "Which U.S. ambassador brought the plant north?",
+            "answer": "Joel Poinsett",
+            "points": 0.5,
+            "accept": [
+              "Poinsett",
+              "Joel R. Poinsett",
+              "Joel Roberts Poinsett"
+            ]
+          }
+        },
+        {
+          "id": "r2q2",
+          "type": "choice",
+          "prompt": "What happens to a reindeer's eye color in winter?",
+          "points": 1,
+          "options": [
+            "Brown to green",
+            "Blue to gold",
+            "No change",
+            "Gold to blue"
+          ],
+          "answer": "D",
+          "bonus": {
+            "prompt": "Reindeer can see a kind of light humans can't. Which?",
+            "answer": "Ultraviolet",
+            "points": 0.5,
+            "accept": [
+              "UV",
+              "UV light",
+              "Ultra violet"
+            ]
+          }
+        },
+        {
+          "id": "r2q3",
+          "type": "choice",
+          "prompt": "Which of these conifers is NOT evergreen?",
+          "points": 1,
+          "options": [
+            "Spruce",
+            "Larch",
+            "Fir",
+            "Pine"
+          ],
+          "answer": "B",
+          "bonus": {
+            "prompt": "What color do its needles turn before they drop?",
+            "answer": "Golden yellow",
+            "points": 0.5,
+            "accept": [
+              "Golden",
+              "Yellow",
+              "Gold",
+              "Yellow gold"
+            ]
+          }
+        },
+        {
+          "id": "r2q4",
+          "type": "choice",
+          "prompt": "About how many inches of snow melt down to one inch of water?",
+          "points": 1,
+          "options": [
+            "2",
+            "5",
+            "10",
+            "25"
+          ],
+          "answer": "C",
+          "bonus": {
+            "prompt": "Is fluffy powder snow a higher or lower ratio than that?",
+            "answer": "Higher",
+            "points": 0.5,
+            "accept": [
+              "Higher ratio",
+              "Higher than that",
+              "Greater"
+            ]
+          }
+        },
+        {
+          "id": "r2q5",
+          "type": "choice",
+          "prompt": "What produces the northern lights?",
+          "points": 1,
+          "options": [
+            "Sunlight reflecting off polar ice",
+            "Charged particles from the sun hitting the atmosphere",
+            "Static electricity building up in winter storm clouds",
+            "Starlight bent by cold, dense polar air"
+          ],
+          "answer": "B",
+          "bonus": {
+            "prompt": "What is the southern version called?",
+            "answer": "Aurora australis",
+            "points": 0.5,
+            "accept": [
+              "Australis",
+              "Southern lights",
+              "Aurora Austalis"
+            ]
+          }
+        },
+        {
+          "id": "r2q6",
+          "type": "choice",
+          "prompt": "What is Earth's axial tilt, which causes the seasons?",
+          "points": 1,
+          "options": [
+            "5.5°",
+            "15.5°",
+            "23.5°",
+            "45.5°"
+          ],
+          "answer": "C",
+          "bonus": {
+            "prompt": "In which month is Earth closest to the sun?",
+            "answer": "January",
+            "points": 0.5,
+            "accept": [
+              "Jan",
+              "Early January"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "around-the-world",
+      "name": "Around the World",
+      "color": "#849585",
+      "fg": "#390C1E",
+      "number": 3,
+      "award": {
+        "name": "Jet-Setting Reindeer",
+        "points": 20
+      },
+      "questions": [
+        {
+          "id": "r3q1",
+          "type": "text",
+          "prompt": "In Japan, which American fast-food chain is a popular Christmas Eve meal?",
+          "points": 1,
+          "answer": "KFC",
+          "accept": [
+            "Kentucky Fried Chicken"
+          ]
+        },
+        {
+          "id": "r3q2",
+          "type": "choice",
+          "prompt": "How many Yule Lads visit Icelandic children in the days before Christmas?",
+          "points": 1,
+          "options": [
+            "8",
+            "12",
+            "13",
+            "24"
+          ],
+          "answer": "C"
+        },
+        {
+          "id": "r3q3",
+          "type": "text",
+          "prompt": "In Italian-American tradition, the Christmas Eve feast features how many kinds of fish?",
+          "points": 1,
+          "answer": "Seven",
+          "accept": [
+            "7"
+          ]
+        },
+        {
+          "id": "r3q4",
+          "type": "text",
+          "prompt": "In Mexico, what is the name of the nine-night processions that reenact Mary and Joseph's search for lodging?",
+          "points": 1,
+          "answer": "Las Posadas",
+          "accept": [
+            "Posadas"
+          ]
+        },
+        {
+          "id": "r3q5",
+          "type": "choice",
+          "prompt": "In the Philippines at Christmas, what is a parol?",
+          "points": 1,
+          "options": [
+            "A rice cake sold outside dawn Mass",
+            "A midnight Christmas Eve feast",
+            "A nine-day series of dawn Masses",
+            "A star-shaped lantern hung in windows and streets"
+          ],
+          "answer": "D"
+        },
+        {
+          "id": "r3q6",
+          "type": "text",
+          "prompt": "On December 13, St. Lucia's Day is celebrated with candle-crowned processions in which Scandinavian country best known for it?",
+          "points": 1,
+          "partial": {
+            "accept": [
+              "Norway",
+              "Denmark",
+              "Finland"
+            ],
+            "points": 0.5
+          },
+          "answer": "Sweden"
+        }
+      ]
+    },
+    {
+      "id": "movies",
+      "name": "Reel Deal",
+      "color": "#E5B1AE",
+      "fg": "#390C1E",
+      "number": 4,
+      "award": {
+        "name": "Hallmark Hall of Famer",
+        "points": 20
+      },
+      "questions": [
+        {
+          "id": "r4q1",
+          "type": "text",
+          "prompt": "In *National Lampoon's Christmas Vacation*, what does Clark Griswold's boss give him instead of a Christmas bonus?",
+          "points": 1,
+          "answer": "A Jelly of the Month Club membership",
+          "accept": [
+            "Jelly of the Month Club",
+            "Jelly of the Month",
+            "Jelly Club",
+            "Jelly of the Month Club membership"
+          ],
+          "bonus": {
+            "prompt": "Which actor plays Cousin Eddie?",
+            "answer": "Randy Quaid",
+            "points": 0.5,
+            "accept": [
+              "Quaid"
+            ]
+          }
+        },
+        {
+          "id": "r4q2",
+          "type": "text",
+          "prompt": "In *It's a Wonderful Life*, what is the name of George Bailey's guardian angel?",
+          "points": 1,
+          "answer": "Clarence",
+          "accept": [
+            "Clarence Odbody"
+          ]
+        },
+        {
+          "id": "r4q3",
+          "type": "text",
+          "prompt": "In *Home Alone*, what are the first names of the two burglars?",
+          "points": 1,
+          "parts": [
+            {
+              "label": "First burglar",
+              "answer": "Harry",
+              "points": 0.5
+            },
+            {
+              "label": "Second burglar",
+              "answer": "Marv",
+              "points": 0.5
+            }
+          ],
+          "answer": "Harry and Marv"
+        },
+        {
+          "id": "r4q4",
+          "type": "text",
+          "prompt": "Which instrument, still new in 1892, gives the \"Dance of the Sugar Plum Fairy\" its twinkling sound?",
+          "points": 1,
+          "answer": "Celesta",
+          "bonus": {
+            "prompt": "Who composed The Nutcracker?",
+            "answer": "Tchaikovsky",
+            "points": 0.5,
+            "accept": [
+              "Tchaikovski",
+              "Chaikovsky",
+              "Pyotr Tchaikovsky",
+              "Peter Tchaikovsky",
+              "Pyotr Ilyich Tchaikovsky"
+            ]
+          }
+        },
+        {
+          "id": "r4q5",
+          "type": "text",
+          "prompt": "In *Elf*, which New York department store does Buddy work in as a Santa's helper?",
+          "points": 1,
+          "answer": "Gimbels",
+          "accept": [
+            "Gimbel's",
+            "Gimbel"
+          ],
+          "bonus": {
+            "prompt": "Which actress plays his love interest, Jovie?",
+            "answer": "Zooey Deschanel",
+            "points": 0.5,
+            "accept": [
+              "Deschanel"
+            ]
+          }
+        },
+        {
+          "id": "r4q6",
+          "type": "text",
+          "prompt": "Which actor played Scrooge in *The Muppet Christmas Carol*?",
+          "points": 1,
+          "answer": "Michael Caine",
+          "accept": [
+            "Caine"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "name-that-tune",
+      "name": "Name That Tune",
+      "color": "#4A6573",
+      "fg": "#F5EBD7",
+      "number": 5,
+      "award": {
+        "name": "Carol Captain",
+        "points": 20
+      },
+      "questions": [
+        {
+          "id": "r5q1",
+          "type": "tune",
+          "prompt": "Press play and name that tune",
+          "clip": "clips/clip-1.mp3",
+          "title": "White Christmas",
+          "artist": "Otis Redding",
+          "composer": "Irving Berlin",
+          "acceptTitle": [],
+          "acceptArtist": [
+            "Redding"
+          ],
+          "acceptComposer": [
+            "Berlin"
+          ],
+          "answer": "White Christmas / Otis Redding / Irving Berlin",
+          "points": 2
+        },
+        {
+          "id": "r5q2",
+          "type": "tune",
+          "prompt": "Press play and name that tune",
+          "clip": "clips/clip-2.mp3",
+          "title": "Santa Tell Me",
+          "artist": "Ariana Grande",
+          "composer": "Ariana Grande, Savan Kotecha, and Ilya Salmanzadeh",
+          "acceptTitle": [],
+          "acceptArtist": [
+            "Grande"
+          ],
+          "acceptComposer": [
+            "Ariana Grande",
+            "Grande",
+            "Savan Kotecha",
+            "Kotecha",
+            "Ilya Salmanzadeh",
+            "Salmanzadeh"
+          ],
+          "answer": "Santa Tell Me / Ariana Grande / Ariana Grande, Savan Kotecha, and Ilya Salmanzadeh",
+          "points": 2
+        },
+        {
+          "id": "r5q3",
+          "type": "tune",
+          "prompt": "Press play and name that tune",
+          "clip": "clips/clip-3.mp3",
+          "title": "Peace on Earth / Little Drummer Boy",
+          "artist": "Bing Crosby and David Bowie",
+          "composer": "Katherine K. Davis, Henry Onorati, and Harry Simeone (\"Little Drummer Boy\"); Ian Fraser, Larry Grossman, and Buz Kohan (\"Peace on Earth\")",
+          "acceptTitle": [
+            "Peace on Earth",
+            "Little Drummer Boy"
+          ],
+          "acceptArtist": [
+            "Bing Crosby",
+            "Crosby",
+            "David Bowie",
+            "Bowie"
+          ],
+          "acceptComposer": [
+            "Katherine K. Davis",
+            "Davis",
+            "Henry Onorati",
+            "Onorati",
+            "Harry Simeone",
+            "Simeone",
+            "Ian Fraser",
+            "Fraser",
+            "Larry Grossman",
+            "Grossman",
+            "Buz Kohan",
+            "Kohan"
+          ],
+          "answer": "Peace on Earth / Little Drummer Boy / Bing Crosby and David Bowie / Katherine K. Davis, Henry Onorati, and Harry Simeone (\"Little Drummer Boy\"); Ian Fraser, Larry Grossman, and Buz Kohan (\"Peace on Earth\")",
+          "points": 2
+        },
+        {
+          "id": "r5q4",
+          "type": "tune",
+          "prompt": "Press play and name that tune",
+          "clip": "clips/clip-4.mp3",
+          "title": "Christmas Tree Farm",
+          "artist": "Taylor Swift",
+          "composer": "Taylor Swift",
+          "acceptTitle": [],
+          "acceptArtist": [
+            "Swift"
+          ],
+          "acceptComposer": [
+            "Swift"
+          ],
+          "answer": "Christmas Tree Farm / Taylor Swift / Taylor Swift",
+          "points": 2
+        },
+        {
+          "id": "r5q5",
+          "type": "tune",
+          "prompt": "Press play and name that tune",
+          "clip": "clips/clip-5.mp3",
+          "title": "The Nutcracker Suite",
+          "artist": "Brian Setzer Orchestra",
+          "composer": "Pyotr Ilyich Tchaikovsky",
+          "acceptTitle": [
+            "Nutcracker",
+            "Nutcracker Suite"
+          ],
+          "acceptArtist": [],
+          "acceptComposer": [
+            "Tchaikovsky"
+          ],
+          "answer": "The Nutcracker Suite / Brian Setzer Orchestra / Pyotr Ilyich Tchaikovsky",
+          "points": 2
+        },
+        {
+          "id": "r5q6",
+          "type": "tune",
+          "prompt": "Press play and name that tune",
+          "clip": "clips/clip-6.mp3",
+          "title": "Christmas with You",
+          "artist": "Joe Wylie",
+          "composer": "Joe Wylie",
+          "acceptTitle": [],
+          "acceptArtist": [
+            "Wylie"
+          ],
+          "acceptComposer": [
+            "Wylie"
+          ],
+          "answer": "Christmas with You / Joe Wylie / Joe Wylie",
+          "points": 2
+        },
+        {
+          "id": "r5q7",
+          "type": "tune",
+          "prompt": "Press play and name that tune",
+          "clip": "clips/clip-7.mp3",
+          "title": "God Rest Ye Merry Gentlemen / We Three Kings",
+          "artist": "Barenaked Ladies feat. Sarah McLachlan",
+          "composer": "traditional English carol (\"God Rest Ye\") and John Henry Hopkins Jr. (\"We Three Kings\")",
+          "acceptTitle": [
+            "God Rest Ye Merry Gentlemen",
+            "We Three Kings"
+          ],
+          "acceptArtist": [
+            "Barenaked Ladies",
+            "Sarah McLachlan",
+            "McLachlan"
+          ],
+          "acceptComposer": [
+            "John Henry Hopkins Jr",
+            "Hopkins",
+            "John Henry Hopkins",
+            "Traditional",
+            "Public domain"
+          ],
+          "answer": "God Rest Ye Merry Gentlemen / We Three Kings / Barenaked Ladies feat. Sarah McLachlan / traditional English carol (\"God Rest Ye\") and John Henry Hopkins Jr. (\"We Three Kings\")",
+          "points": 2
+        },
+        {
+          "id": "r5q8",
+          "type": "tune",
+          "prompt": "Press play and name that tune",
+          "clip": "clips/clip-8.mp3",
+          "title": "Must Be Santa",
+          "artist": "Bob Dylan",
+          "composer": "Hal Moore and Bill Fredricks",
+          "acceptTitle": [],
+          "acceptArtist": [
+            "Dylan"
+          ],
+          "acceptComposer": [
+            "Hal Moore",
+            "Moore",
+            "Bill Fredricks",
+            "Fredricks"
+          ],
+          "answer": "Must Be Santa / Bob Dylan / Hal Moore and Bill Fredricks",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "emoji",
+      "name": "Emoji Christmas Specials",
+      "color": "#F0D58C",
+      "fg": "#390C1E",
+      "number": 6,
+      "award": {
+        "name": "Emoji Elf",
+        "points": 20
+      },
+      "questions": [
+        {
+          "id": "r6q1",
+          "type": "emoji",
+          "prompt": "Name this Christmas special",
+          "emoji": "🦌🔴👃🌫️🎅🛷🧝🦷❄️👹🏝️🧸",
+          "points": 1,
+          "answer": "Rudolph the Red-Nosed Reindeer"
+        },
+        {
+          "id": "r6q2",
+          "type": "emoji",
+          "prompt": "Name this Christmas special",
+          "emoji": "🧒🌲😔🐶🏠💡🎹💃🧠📖",
+          "points": 1,
+          "answer": "A Charlie Brown Christmas",
+          "accept": [
+            "Charlie Brown Christmas"
+          ]
+        },
+        {
+          "id": "r6q3",
+          "type": "emoji",
+          "prompt": "Name this Christmas special",
+          "emoji": "🟢😠🏔️🐶🦌🛷🎁🏘️❤️3️⃣",
+          "points": 1,
+          "answer": "How the Grinch Stole Christmas!",
+          "accept": [
+            "Grinch Stole Christmas",
+            "The Grinch"
+          ]
+        },
+        {
+          "id": "r6q4",
+          "type": "emoji",
+          "prompt": "Name this Christmas special",
+          "emoji": "⛄🎩✨👧🐰🧙🚂☀️💧🔁",
+          "points": 1,
+          "answer": "Frosty the Snowman"
+        },
+        {
+          "id": "r6q5",
+          "type": "emoji",
+          "prompt": "Name this Christmas special",
+          "emoji": "🚫🎅🤧👵🧝🔥❄️🌴🌨️🎁",
+          "points": 1,
+          "note": "Heat Miser and Snow Miser",
+          "answer": "The Year Without a Santa Claus",
+          "accept": [
+            "Year Without Santa Claus"
+          ]
+        },
+        {
+          "id": "r6q6",
+          "type": "emoji",
+          "prompt": "Name this Christmas special",
+          "emoji": "🥁👦🐑🐪🌟👑👑👑👶🌙🏜️",
+          "points": 1,
+          "answer": "The Little Drummer Boy"
+        }
+      ]
+    },
+    {
+      "id": "bonus",
+      "name": "Bonus Questions",
+      "color": "#2F4A3A",
+      "fg": "#F5EBD7",
+      "number": null,
+      "questions": [
+        {
+          "id": "r7q1",
+          "type": "text",
+          "prompt": "Which Protestant church, founded in what is now the Czech Republic, founded Bethlehem, Pennsylvania?",
+          "points": 1,
+          "answer": "The Moravian Church",
+          "accept": [
+            "Moravians",
+            "Moravian"
+          ],
+          "bonus": {
+            "prompt": "Name the count who named the settlement.",
+            "answer": "Count Nicolaus von Zinzendorf",
+            "points": 0.5,
+            "accept": [
+              "Nicolaus von Zinzendorf",
+              "Nikolaus von Zinzendorf",
+              "Zinzendorf",
+              "Count Zinzendorf"
+            ]
+          }
+        },
+        {
+          "id": "r7q2",
+          "type": "text",
+          "prompt": "In the song \"The Twelve Days of Christmas,\" how many gifts are given in total across all twelve days?",
+          "points": 5,
+          "hint": "Worth 5 points. No betting: just give your best answer.",
+          "answer": "364",
+          "note": "Each day's verse repeats the earlier gifts, so the total is 1 + 3 + 6 + 10 + 15 + 21 + 28 + 36 + 45 + 55 + 66 + 78.",
+          "accept": [
+            "three hundred sixty four",
+            "three hundred and sixty four",
+            "364 gifts"
+          ]
+        }
+      ]
+    }
+  ],
+  "overall": [
+    {
+      "place": 1,
+      "name": "Star on the Tree",
+      "points": 50
+    },
+    {
+      "place": 2,
+      "name": "Silver Bell",
+      "points": 40
+    },
+    {
+      "place": 3,
+      "name": "Candy Cane",
+      "points": 30
+    }
+  ],
+  "categoryPoints": 20
+}
