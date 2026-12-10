@@ -4,5 +4,5 @@
 //           On localhost the dev server (`npm run dev`, port 8081) answers at '/api'.
 // The deadline, game date and host passcode are NOT here: they live in the sheet's "v2 Config" tab.
 window.TRIVIA_CONFIG = {
-  apiUrl: (location.hostname === 'localhost' || location.hostname === '127.0.0.1') ? '/api' : 'PASTE_V2_EXEC_URL_HERE',
+  apiUrl: (location.hostname === 'localhost' || location.hostname === '127.0.0.1') ? '/api' : 'https://script.google.com/macros/s/AKfycbwHVGrmqLh8rJa2TbQfbWqj6QW18PPeJIOBFWaXT0oXhkKvYvvWyjLY290XysKrQtJqsw/exec',
 };
