@@ -199,6 +199,21 @@ t('API: join, save, reload, name clash, review, lock', () => {
   assert.deepStrictEqual(ov.overall[0].winners.map((x) => x.player), ['Bob']);
   assert.deepStrictEqual(ov.overrides, { 'overall:1': ['Bob'] });
   assert.deepStrictEqual(api.handle({ action: 'override', passcode: 'pw', award: 'overall:1', winners: null }).overrides, {});
+  // host renames award titles (round and overall); blank goes back to the default; winners overrides are unaffected
+  assert.strictEqual(api.handle({ action: 'setTitle', passcode: 'bad', award: 'round:cold-hard-facts', title: 'X' }).error, 'bad_passcode');
+  assert.strictEqual(api.handle({ action: 'setTitle', passcode: 'pw', award: 'round:nope', title: 'X' }).error, 'unknown_award');
+  const rt = api.handle({ action: 'setTitle', passcode: 'pw', award: 'round:cold-hard-facts', title: '  Frosty   Genius ' });
+  assert.strictEqual(rt.key.rounds[1].award.name, 'Frosty Genius');
+  const ot = api.handle({ action: 'setTitle', passcode: 'pw', award: 'overall:1', title: 'Grand Champion' });
+  assert.strictEqual(ot.overall[0].name, 'Grand Champion'); assert.strictEqual(ot.key.overall[0].name, 'Grand Champion');
+  assert.strictEqual(ot.key.rounds[1].award.name, 'Frosty Genius');
+  assert.notStrictEqual(key.rounds[1].award.name, 'Frosty Genius'); // the answer key itself is not mutated
+  api.handle({ action: 'override', passcode: 'pw', award: 'overall:1', winners: ['Bob'] });
+  assert.strictEqual(api.handle({ action: 'hostData', passcode: 'pw' }).overall[0].name, 'Grand Champion');
+  api.handle({ action: 'override', passcode: 'pw', award: 'overall:1', winners: null });
+  api.handle({ action: 'setTitle', passcode: 'pw', award: 'overall:1', title: '' });
+  const rs = api.handle({ action: 'setTitle', passcode: 'pw', award: 'round:cold-hard-facts', title: '' });
+  assert.strictEqual(rs.key.rounds[1].award.name, 'Snow-It-All'); assert.deepStrictEqual(rs.overrides, {});
   assert.strictEqual(h.queue.length, 0);
   assert.strictEqual(h.scores.find((s) => s.player === 'Ann').total, 3);
   assert.strictEqual(h.scores.find((s) => s.player === 'Bob').total, 1); // r1q4 C correct, r1q1 rejected

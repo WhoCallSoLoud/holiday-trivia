@@ -122,3 +122,5 @@ To change a question or accepted spelling: edit `questions-source.md` or the `AC
 3. **Clips:** the doc says the clips are in Larisa's Drive. v2 reuses the v1 clips; confirm they do not give the titles away.
 4. **Deadline and game date** are set in `v2 Config`.
 5. The last emoji of Round 6 Q3 had a stray duplicated keycap character in the doc; it is a single 3️⃣ here.
+
+* **Award titles can be renamed from the host screen**: press **W** (Winners), then **Rename title** on any round or overall award. Blank restores the original. Titles are saved in the sheet with the winner overrides.

@@ -399,13 +399,30 @@
       render();
     }).catch(function () { alert('Could not reach the sheet to save that change.'); render(); });
   }
+  function setTitle(award, title) {
+    return UI.api({ action: 'setTitle', passcode: pass, award: award, title: title }).then(function (r) {
+      if (r.ok) { apply(r); editing = null; } else alert('The sheet refused that change (' + (r.error || 'unknown') + '). Make sure the newest Code.gs is deployed as a New version.');
+      render();
+    }).catch(function () { alert('Could not reach the sheet to save that change.'); render(); });
+  }
   function winnersPanel() {
     var rows = awardList().map(function (a) {
       var ed = editing && editing.award === a.id;
+      if (editing && editing.title === a.id) {
+        var inp = h('input', { type: 'text', maxlength: '60', value: a.title, 'aria-label': 'Award title', style: { font: '600 18px var(--serif)', padding: '8px 10px', borderRadius: '8px', border: '1px solid #aaa', minWidth: '320px' } });
+        var save = function () { setTitle(a.id, inp.value); };
+        inp.addEventListener('keydown', function (ev) { if (ev.key === 'Enter') { ev.preventDefault(); save(); } });
+        setTimeout(function () { inp.focus(); inp.select(); }, 0);
+        return h('div', { class: 'qitem edit' }, h('div', { class: 'who' }, 'Rename this award', h('em', null, a.sub)), inp,
+          h('div', { class: 'exp' }, 'This is the title shown on the award slide, recap, podium and exports. Leave it blank to go back to the original.'),
+          h('div', { class: 'acts' }, h('button', { class: 'hbtn primary', type: 'button', onclick: save }, 'Save title'),
+            h('button', { class: 'hbtn', type: 'button', onclick: function () { editing = null; render(); } }, 'Cancel')));
+      }
       var head = h('div', { class: 'who' }, a.title, h('em', null, a.sub + (a.manual ? ' · set by host' : '')));
       var cur = h('div', { class: 'ans' }, a.winners.length ? a.winners.join(' & ') : 'No winner');
       if (!ed) return h('div', { class: 'qitem' }, head, cur,
         h('div', { class: 'acts' }, h('button', { class: 'hbtn', type: 'button', onclick: function () { editing = { award: a.id, sel: a.winners.slice() }; render(); } }, 'Change winners'),
+          h('button', { class: 'hbtn', type: 'button', onclick: function () { editing = { title: a.id }; render(); } }, 'Rename title'),
           a.manual ? h('button', { class: 'hbtn', type: 'button', onclick: function () { setOverride(a.id, null); } }, 'Back to automatic') : null));
       var chips = D.players.map(function (n) {
         var on = editing.sel.indexOf(n) >= 0;
@@ -426,7 +443,7 @@
             h('button', { class: 'hbtn primary', type: 'button', onclick: function () { exportAwards(true); } }, 'Export full deck (PDF)'),
             h('button', { class: 'hbtn', type: 'button', onclick: function () { exportAwards(false); } }, 'Awards only (PDF)'),
             h('button', { class: 'hbtn', type: 'button', onclick: function () { wpanel = false; editing = null; render(); } }, 'Close'))),
-        h('div', { class: 'exp', style: { font: '400 15px/1.4 var(--serif)' } }, 'Winners are worked out automatically from the scores. Change them here and the award slides, recap, podium and Scores tab all follow. “Back to automatic” undoes a change. Exports open your print dialog: choose “Save as PDF”. The full deck has every slide, including the answer reveals.'),
+        h('div', { class: 'exp', style: { font: '400 15px/1.4 var(--serif)' } }, 'Winners are worked out automatically from the scores. Change them here and the award slides, recap, podium and Scores tab all follow. “Back to automatic” undoes a change. “Rename title” changes an award’s name (for example “Snow-It-All”); leave it blank to restore the original. Exports open your print dialog: choose “Save as PDF”. The full deck has every slide, including the answer reveals.'),
         h('div', { class: 'qlist' }, rows)));
   }
   function exportAwards(all) { // all = true: the whole deck (intro, every answer reveal, awards); otherwise awards only

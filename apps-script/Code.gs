@@ -457,8 +457,13 @@ var TRIVIA_KEY = {"rounds":[{"id":"santa-lore","name":"Santa Lore","color":"#C41
         var it = flat.items[id];
         return { id: it.id, qid: it.qid, kind: it.kind, mode: it.mode, label: it.label, points: it.points, shown: it.shown, round: it.round };
       });
+      var titles = ov.titles && typeof ov.titles === 'object' ? ov.titles : {};
+      var keyOut = JSON.parse(JSON.stringify(key));
+      keyOut.rounds.forEach(function (r) { if (r.award && titles['round:' + r.id]) r.award.name = String(titles['round:' + r.id]); });
+      keyOut.overall.forEach(function (o) { if (titles['overall:' + o.place]) o.name = String(titles['overall:' + o.place]); });
+      res.overall.forEach(function (o) { if (titles['overall:' + o.place]) o.name = String(titles['overall:' + o.place]); });
       return {
-        ok: true, key: key, items: items, players: names, answers: answers, queue: queue,
+        ok: true, key: keyOut, items: items, players: names, answers: answers, queue: queue,
         scores: res.rows, categories: res.categories, overall: res.overall, overrides: ov,
         deadline: cfg.deadline || null, gameDate: cfg.gameDate || '', locked: isLocked(cfg),
       };
@@ -486,6 +491,25 @@ var TRIVIA_KEY = {"rounds":[{"id":"santa-lore","name":"Santa Lore","color":"#C41
       return store.lock(function () {
         var ov = parseOverrides(store.getConfig().overrides);
         if (list === null) delete ov[award]; else ov[award] = list;
+        store.setOverrides(JSON.stringify(ov));
+        return buildHostData();
+      });
+    }
+
+    // Host renames an award title: { award: 'round:<id>' | 'overall:<place>', title: 'text' | '' (blank = back to the default) }
+    function setTitle(req) {
+      var bad = hostAuth(req);
+      if (bad) return bad;
+      var award = String(req.award || ''), okAward = false;
+      key.rounds.forEach(function (r) { if (r.award && award === 'round:' + r.id) okAward = true; });
+      key.overall.forEach(function (o) { if (award === 'overall:' + o.place) okAward = true; });
+      if (!okAward) return { ok: false, error: 'unknown_award' };
+      var title = String(req.title == null ? '' : req.title).replace(/\s+/g, ' ').trim().slice(0, 60);
+      return store.lock(function () {
+        var ov = parseOverrides(store.getConfig().overrides);
+        var t = ov.titles && typeof ov.titles === 'object' && !Array.isArray(ov.titles) ? ov.titles : {};
+        if (title) t[award] = title; else delete t[award];
+        if (Object.keys(t).length) ov.titles = t; else delete ov.titles;
         store.setOverrides(JSON.stringify(ov));
         return buildHostData();
       });
@@ -569,6 +593,7 @@ var TRIVIA_KEY = {"rounds":[{"id":"santa-lore","name":"Santa Lore","color":"#C41
           case 'hostData': return hostData(req);
           case 'review': return review(req);
           case 'override': return override(req);
+          case 'setTitle': return setTitle(req);
           case 'pick': return pick(req);
           case 'reviewMany': return reviewMany(req);
           default: return { ok: false, error: 'unknown_action' };
