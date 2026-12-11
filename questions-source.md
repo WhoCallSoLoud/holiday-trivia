@@ -10,7 +10,7 @@ Six rounds plus two bonus questions fit about an hour for teams of 3-4 with no l
 - **Each round:** Read all six questions, give teams about 4 minutes to answer, then reveal answers together.
 - **Answers:** One captain per team submits in a Google Form or the chat. Honor system: no phones for searching.
 - **Points:** 1 point per question. Half-point bonuses are marked. Where a question has two parts, each part is worth half a point unless noted.
-- **Bonus Question 2:** One last bonus question worth 5 points, no betting.
+- **Bonus Question 2:** One last bonus question worth 5 points.
 
 ## Round 1: Santa Lore
 

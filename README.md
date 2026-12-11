@@ -16,8 +16,8 @@ project, `/exec` URL, GitHub Pages site, and browser storage keys (see "Isolatio
 | Round 2 | The Reason for the Season | **Cold Hard Facts** (winter nature and science). Six multiple-choice questions, correct answers A, D, B, C, B, C, each with a ½-point fun-fact bonus. Max 9 points. Award: "Snow-It-All" |
 | Round 4 | Movies | **Reel Deal**. Q4 is the *A Christmas Prince* question (Aldovia, bonus: Rose McIver), same as v1 |
 | Round 6 | Emoji strings from the old doc | The v2 doc's emoji strings |
-| Closing section | One "Bonus Round" (Bethlehem, PA) | **Two bonus questions**: Bonus Question 1 (Oh Little Town of Bethlehem (PA), ½ bonus) and **Bonus Question 2: The Twelve Days of Christmas**, worth **5 points**, no betting, answer 364 |
-| Tiebreakers / wager | Not used | Not in the doc or the app: no tiebreaker questions or slides, no wager UI or logic. Ties still share a place and the full prize |
+| Closing section | One "Bonus Round" (Bethlehem, PA) | **Two bonus questions**: Bonus Question 1 (Oh Little Town of Bethlehem (PA), ½ bonus) and **Bonus Question 2: The Twelve Days of Christmas**, worth **5 points**, answer 364 |
+| Tiebreakers | Not used | Not in the doc or the app: no tiebreaker questions or slides. Ties still share a place and the full prize |
 | Intro and welcome text | v1 wording | Say "six rounds and two bonus questions", 1 point per question, ½ bonuses, Bonus Question 2 worth 5 points |
 | Announcement text | "Sunday, December 6" | Uses the **Game date** in the sheet's v2 Config tab, or "after the deadline" if it is blank |
 
@@ -97,7 +97,7 @@ To change a question or accepted spelling: edit `questions-source.md` or the `AC
 * **Name That Tune** is scored as in v1: 1 for the title, ½ artist, ½ composer (2 per clip). The v2 doc's Round 5 intro still
   says "half a point for the title, half for the artist or composer"; that line is the old doc wording, so v1's three-field scoring
   was kept. To follow the doc literally, change the tune points in `parseTune` and `lib/scoring.js`.
-* **Bonus Question 2** is one text answer worth 5 points ("364", or "three hundred sixty-four"). No wager.
+* **Bonus Question 2** is one text answer worth 5 points ("364", or "three hundred sixty-four").
 * Text matching ignores case, punctuation, accents, "the" and a leading "a". One or two typos are tolerated by length,
   never for numbers. Near-misses are auto-credited **and** queued for review. Anything else non-blank goes to the queue with no credit.
 * Around the World Q6 (St. Lucia): Sweden = 1, Norway/Denmark/Finland = ½.

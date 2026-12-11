@@ -165,7 +165,7 @@
       h('p', { class: 'lead' }, isLocked
         ? 'The answer form has closed. Answers and winners will be announced ' + announceWhen() + '.'
         : 'Answer at your own pace, any time before ' + fmtDeadline() + '. Answers and winners will be announced ' + announceWhen() + '.'),
-      h('p', { class: 'fmt' }, 'Six rounds and two bonus questions. Each question is worth 1 point, and the ½-point bonuses are marked. Bonus Question 2 is worth 5 points, with no betting.'),
+      h('p', { class: 'fmt' }, 'Six rounds and two bonus questions. Each question is worth 1 point, and the ½-point bonuses are marked. Bonus Question 2 is worth 5 points.'),
       h('p', { class: 'honor' }, h('b', null, 'Play fair: '), 'no Googling, no asking Alexa or a chatbot, and no phoning a friend. Anyone caught getting outside help gets coal in their stocking, and Krampus will be paying a visit. 🎄'),
       h('label', { class: 'lab' }, 'Your name', nameIn),
       S.err ? h('p', { class: 'err', role: 'alert' }, S.err) : null,

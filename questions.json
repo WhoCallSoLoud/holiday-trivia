@@ -739,7 +739,7 @@
           "type": "text",
           "prompt": "In the song \"The Twelve Days of Christmas,\" how many gifts are given in total across all twelve days?",
           "points": 5,
-          "hint": "Worth 5 points. No betting: just give your best answer.",
+          "hint": "Worth 5 points.",
           "answer": "364",
           "note": "Each day's verse repeats the earlier gifts, so the total is 1 + 3 + 6 + 10 + 15 + 21 + 28 + 36 + 45 + 55 + 66 + 78.",
           "accept": [

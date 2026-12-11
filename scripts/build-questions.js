@@ -4,7 +4,7 @@
 //   public/questions.public.json   same questions with every answer stripped: what players load
 //
 // v2: Round 2 is Cold Hard Facts, Round 4 is Reel Deal, and the closing section is two bonus questions
-// (Bethlehem, PA and The Twelve Days of Christmas, 5 points, no betting). There are no tiebreakers.
+// (Bethlehem, PA and The Twelve Days of Christmas, 5 points). There are no tiebreakers.
 //
 // Usage: node scripts/build-questions.js
 'use strict';
@@ -221,13 +221,13 @@ function parseEmoji(line, qid) {
   return q;
 }
 
-// Bonus Question 2 (The Twelve Days of Christmas): one text answer worth 5 points, no betting.
+// Bonus Question 2 (The Twelve Days of Christmas): one text answer worth 5 points.
 function parseBonus2(text, qid) {
   const pm = text.match(/\*\*Bonus question\*\*:\s*(.+)/);
   const am = text.match(/^\*Answer:\s*([\s\S]*?)\*\s*$/m);
   if (!pm || !am) throw new Error('Cannot parse Bonus Question 2');
   const nm = strip(am[1]).match(/^(\S+?)\.\s+([\s\S]+)$/);
-  const q = { id: qid, type: 'text', prompt: strip(pm[1]), points: 5, hint: 'Worth 5 points. No betting: just give your best answer.', answer: nm ? nm[1] : noDot(strip(am[1])) };
+  const q = { id: qid, type: 'text', prompt: strip(pm[1]), points: 5, hint: 'Worth 5 points.', answer: nm ? nm[1] : noDot(strip(am[1])) };
   if (nm) q.note = strip(nm[2]);
   if (ACCEPT[qid]) q.accept = ACCEPT[qid];
   return q;
