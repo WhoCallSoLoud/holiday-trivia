@@ -390,20 +390,23 @@
         },
         {
           "id": "r4q4",
-          "type": "text",
-          "prompt": "Which instrument, still new in 1892, gives the \"Dance of the Sugar Plum Fairy\" its twinkling sound?",
+          "type": "choice",
+          "prompt": "In the Netflix movie *A Christmas Prince*, journalist Amber Moore travels to which fictional country to cover its prince?",
           "points": 1,
-          "answer": "Celesta",
+          "options": [
+            "Genovia",
+            "Lichtenburg",
+            "Aldovia",
+            "Eldoria"
+          ],
+          "answer": "C",
           "bonus": {
-            "prompt": "Who composed The Nutcracker?",
-            "answer": "Tchaikovsky",
+            "prompt": "Which actress plays Amber?",
+            "answer": "Rose McIver",
             "points": 0.5,
             "accept": [
-              "Tchaikovski",
-              "Chaikovsky",
-              "Pyotr Tchaikovsky",
-              "Peter Tchaikovsky",
-              "Pyotr Ilyich Tchaikovsky"
+              "McIver",
+              "Rose McIver"
             ]
           }
         },

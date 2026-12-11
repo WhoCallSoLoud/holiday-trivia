@@ -14,7 +14,7 @@ project, `/exec` URL, GitHub Pages site, and browser storage keys (see "Isolatio
 |---|---|---|
 | Title | Christmas Trivia | **Holiday Trivia** (page titles, headers, PDFs, README) |
 | Round 2 | The Reason for the Season | **Cold Hard Facts** (winter nature and science). Six multiple-choice questions, correct answers A, D, B, C, B, C, each with a ½-point fun-fact bonus. Max 9 points. Award: "Snow-It-All" |
-| Round 4 | Movies | **Reel Deal**. Q4 is now the Celesta question (bonus: Tchaikovsky) instead of A Christmas Prince |
+| Round 4 | Movies | **Reel Deal**. Q4 is the *A Christmas Prince* question (Aldovia, bonus: Rose McIver), same as v1 |
 | Round 6 | Emoji strings from the old doc | The v2 doc's emoji strings |
 | Closing section | One "Bonus Round" (Bethlehem, PA) | **Two bonus questions**: Bonus Question 1 (Oh Little Town of Bethlehem (PA), ½ bonus) and **Bonus Question 2: The Twelve Days of Christmas**, worth **5 points**, no betting, answer 364 |
 | Tiebreakers / wager | Not used | Not in the doc or the app: no tiebreaker questions or slides, no wager UI or logic. Ties still share a place and the full prize |

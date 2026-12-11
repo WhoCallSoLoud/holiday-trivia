@@ -87,9 +87,9 @@ t('Cold Hard Facts: six multiple-choice questions A D B C B C, each with a ½ fu
   assert.strictEqual(b('r2q6', 'January').auto, 0.5); assert.strictEqual(b('r2q6', 'july').auto, 0);
   assert.strictEqual(sc('r2q3', { r2q3: 'b' }).r2q3.auto, 1); assert.strictEqual(sc('r2q3', { r2q3: 'D' }).r2q3.auto, 0);
 });
-t('Round 4 is Reel Deal; Celesta question and Tchaikovsky bonus', () => {
+t('Round 4 is Reel Deal; Christmas Prince question (Aldovia) and McIver bonus', () => {
   assert.strictEqual(key.rounds[3].name, 'Reel Deal');
-  const r = sc('r4q4', { r4q4: 'celesta', 'r4q4.b': 'tchaikovsky' });
+  const r = sc('r4q4', { r4q4: 'c', 'r4q4.b': 'rose mciver' });
   assert.strictEqual(r.r4q4.auto + r['r4q4.b'].auto, 1.5);
 });
 t('Bonus Question 1 (Bethlehem) and Bonus Question 2 (Twelve Days, 5 points, no wager)', () => {
@@ -218,7 +218,7 @@ t('API: join, save, reload, name clash, review, lock', () => {
 });
 t('public questions file contains no answers', () => {
   const txt = require('fs').readFileSync(path.join(__dirname, '../public/questions.public.json'), 'utf8');
-  ['Gene Autry', 'Joel Poinsett', 'Celesta', 'Tchaikovsky', 'Shoup', 'Otis Redding', 'Gimbels', 'Zinzendorf', '364', '"answer"', '"accept"', '"note"'].forEach((s) => {
+  ['Gene Autry', 'Joel Poinsett', 'McIver', 'Shoup', 'Otis Redding', 'Gimbels', 'Zinzendorf', '364', '"answer"', '"accept"', '"note"'].forEach((s) => {
     assert.ok(!txt.includes(s), 'leaked: ' + s);
   });
 });

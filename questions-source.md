@@ -46,7 +46,7 @@ Each question has a half-point fun-fact bonus.
 1. In *National Lampoon's Christmas Vacation*, what does Clark Griswold's boss give him instead of a Christmas bonus? Bonus ½: Which actor plays Cousin Eddie? *Answer: A Jelly of the Month Club membership. Bonus: Randy Quaid.*
 2. In *It's a Wonderful Life*, what is the name of George Bailey's guardian angel? *Answer: Clarence.*
 3. In *Home Alone*, what are the first names of the two burglars? (½ point each) *Answer: Harry and Marv.*
-4. Which instrument, still new in 1892, gives the "Dance of the Sugar Plum Fairy" its twinkling sound? Bonus ½: Who composed *The Nutcracker*? *Answer: Celesta. Bonus: Tchaikovsky.*
+4. In the Netflix movie *A Christmas Prince*, journalist Amber Moore travels to which fictional country to cover its prince? A) Genovia  B) Lichtenburg  C) Aldovia  D) Eldoria  Bonus ½: Which actress plays Amber?  *Answer: C) Aldovia. Bonus: Rose McIver.*
 5. In *Elf*, which New York department store does Buddy work in as a Santa's helper? Bonus ½: Which actress plays his love interest, Jovie? *Answer: Gimbels. Bonus: Zooey Deschanel.*
 6. Which actor played Scrooge in *The Muppet Christmas Carol*? *Answer: Michael Caine.*
 

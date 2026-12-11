@@ -49,7 +49,7 @@ const ACCEPT = {
   'r4q1': ['Jelly of the Month Club', 'Jelly of the Month', 'Jelly Club', 'Jelly of the Month Club membership'],
   'r4q1.b': ['Quaid'],
   'r4q2': ['Clarence Odbody'],
-  'r4q4.b': ['Tchaikovski', 'Chaikovsky', 'Pyotr Tchaikovsky', 'Peter Tchaikovsky', 'Pyotr Ilyich Tchaikovsky'],
+  'r4q4.b': ['McIver', 'Rose McIver'],
   'r4q5': ["Gimbel's", 'Gimbel'],
   'r4q5.b': ['Deschanel'],
   'r4q6': ['Caine'],
