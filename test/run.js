@@ -92,6 +92,13 @@ t('Round 4 is Reel Deal; Christmas Prince question (Aldovia) and McIver bonus', 
   const r = sc('r4q4', { r4q4: 'c', 'r4q4.b': 'rose mciver' });
   assert.strictEqual(r.r4q4.auto + r['r4q4.b'].auto, 1.5);
 });
+t('Clip 6 is Last Christmas by Wham! (George Michael)', () => {
+  const q = key.rounds[4].questions[5];
+  assert.strictEqual(q.title, 'Last Christmas');
+  const r = sc('r5q6', { 'r5q6.title': 'last christmas', 'r5q6.artist': 'Wham!', 'r5q6.composer': 'George Michael' });
+  assert.strictEqual(r['r5q6.title'].auto + r['r5q6.artist'].auto + r['r5q6.composer'].auto, 2);
+  assert.strictEqual(sc('r5q6', { 'r5q6.artist': 'George Michael' })['r5q6.artist'].auto, 0.5);
+});
 t('Bonus Question 1 (Bethlehem) and Bonus Question 2 (Twelve Days, 5 points, no wager)', () => {
   const bonus = key.rounds[6];
   assert.strictEqual(bonus.name, 'Bonus Questions'); assert.strictEqual(bonus.questions.length, 2);

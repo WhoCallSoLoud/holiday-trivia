@@ -570,17 +570,19 @@
           "type": "tune",
           "prompt": "Press play and name that tune",
           "clip": "clips/clip-6.mp3",
-          "title": "Christmas with You",
-          "artist": "Joe Wylie",
-          "composer": "Joe Wylie",
+          "title": "Last Christmas",
+          "artist": "Wham!",
+          "composer": "George Michael",
           "acceptTitle": [],
           "acceptArtist": [
-            "Wylie"
+            "Wham",
+            "George Michael",
+            "Wham!"
           ],
           "acceptComposer": [
-            "Wylie"
+            "Michael"
           ],
-          "answer": "Christmas with You / Joe Wylie / Joe Wylie",
+          "answer": "Last Christmas / Wham! / George Michael",
           "points": 2
         },
         {

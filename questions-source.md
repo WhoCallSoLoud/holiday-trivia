@@ -59,7 +59,7 @@ Play about 10 seconds of each clip. Half a point for the title, half for the art
 3. *Clip 3: "Peace on Earth / Little Drummer Boy," Bing Crosby and David Bowie. Composers: Katherine K. Davis, Henry Onorati, and Harry Simeone ("Little Drummer Boy"); Ian Fraser, Larry Grossman, and Buz Kohan ("Peace on Earth").*
 4. *Clip 4: "Christmas Tree Farm," Taylor Swift. Composer: Taylor Swift.*
 5. *Clip 5: "The Nutcracker Suite," Brian Setzer Orchestra. Composer: Pyotr Ilyich Tchaikovsky.*
-6. *Clip 6: "Christmas with You," Joe Wylie. Composer: Joe Wylie.*
+6. *Clip 6: "Last Christmas," Wham!. Composer: George Michael.*
 7. *Clip 7: "God Rest Ye Merry Gentlemen / We Three Kings," Barenaked Ladies feat. Sarah McLachlan. Composers: traditional English carol ("God Rest Ye") and John Henry Hopkins Jr. ("We Three Kings").*
 8. *Clip 8: "Must Be Santa," Bob Dylan. Composers: Hal Moore and Bill Fredricks.*
 

@@ -54,6 +54,7 @@ const ACCEPT = {
   'r4q5.b': ['Deschanel'],
   'r4q6': ['Caine'],
   'r5q5.title': ['Nutcracker', 'Nutcracker Suite'],
+  'r5q6.artist': ['Wham', 'George Michael', 'Wham!'],
   'r6q2': ['Charlie Brown Christmas'],
   'r6q3': ['Grinch Stole Christmas', 'The Grinch'],
   'r6q5': ['Year Without Santa Claus'],

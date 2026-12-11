@@ -124,3 +124,5 @@ To change a question or accepted spelling: edit `questions-source.md` or the `AC
 5. The last emoji of Round 6 Q3 had a stray duplicated keycap character in the doc; it is a single 3️⃣ here.
 
 * **Award titles can be renamed from the host screen**: press **W** (Winners), then **Rename title** on any round or overall award. Blank restores the original. Titles are saved in the sheet with the winner overrides.
+
+* **Clip 6** is "Last Christmas" by Wham! (composer George Michael). Replace `public/clips/clip-6.mp3` with that audio; the file name must stay `clip-6.mp3`.
