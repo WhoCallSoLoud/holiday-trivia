@@ -19,7 +19,7 @@ project, `/exec` URL, GitHub Pages site, and browser storage keys (see "Isolatio
 | Closing section | One "Bonus Round" (Bethlehem, PA) | **Two bonus questions**: Bonus Question 1 (Oh Little Town of Bethlehem (PA), ½ bonus) and **Bonus Question 2: The Twelve Days of Christmas**, worth **5 points**, answer 364 |
 | Tiebreakers | Not used | Not in the doc or the app: no tiebreaker questions or slides. Ties still share a place and the full prize |
 | Intro and welcome text | v1 wording | Say "six rounds and two bonus questions", 1 point per question, ½ bonuses, Bonus Question 2 worth 5 points |
-| Announcement text | "Sunday, December 6" | Uses the **Game date** in the sheet's v2 Config tab, or "after the deadline" if it is blank |
+| Announcement text | "Sunday, December 6" | Removed from the welcome and last screens, along with the format paragraph |
 
 Everything else is v1: styling, layout, slides, scoring rules, timer and deadline lock, answer reveal,
 bonus handling, Name That Tune clip playback, review queue, leaderboard, host picks, winner overrides,

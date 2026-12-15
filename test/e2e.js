@@ -27,7 +27,7 @@ let n = 0; const ok = (m) => console.log('ok  ' + m, ++n && '');
     const mk = async () => { const c = await browser.newContext({ viewport: { width: 390, height: 844 } }); await c.route('**/clips/*.mp3', (r) => r.fulfill({ body: wav(), contentType: 'audio/wav' })); return c; };
     const ctx1 = await mk(), p = await ctx1.newPage();
     await p.goto(URL);
-    assert.match(await p.textContent('.lead'), /announced on Saturday, December 20/); ok('welcome shows the announcement date');
+    assert.ok(!/announced|Six rounds/.test(await p.evaluate(() => document.body.innerText)), 'no announcement/format text'); ok('welcome has no announcement or format text');
     await p.fill('#name', 'Ann'); await p.click('text=Begin');
     await p.waitForSelector('.qhead');
     await p.fill('#f-r1q1', 'gene autry'); await p.click('.navrow .primary');

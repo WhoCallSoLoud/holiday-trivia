@@ -45,7 +45,6 @@
     return Date.now() + S.skew >= new Date(S.cfg.deadline).getTime();
   }
   function fmtDate() { return S.cfg.gameDate || 'the night of the party'; }
-  function announceWhen() { return S.cfg.gameDate ? 'on ' + S.cfg.gameDate : 'soon'; }
   function firstUnanswered() {
     for (var i = 0; i < S.steps.length; i++) if (!answered(S.steps[i].q)) return i;
     return 0;
@@ -158,10 +157,7 @@
     return shell('#390C1E', true, 0, [
       h('div', { class: 'eyebrow' }, 'Virtual Holiday Game Night'),
       h('h1', { class: 'title' }, 'Holiday', h('br'), 'Trivia'),
-      h('p', { class: 'lead' }, isLocked
-        ? 'The answer form has closed. Answers and winners will be announced ' + announceWhen() + '.'
-        : 'Answer at your own pace. Answers and winners will be announced ' + announceWhen() + '.'),
-      h('p', { class: 'fmt' }, 'Six rounds and two bonus questions. Each question is worth 1 point, and the ½-point bonuses are marked. Bonus Question 2 is worth 5 points.'),
+      isLocked ? h('p', { class: 'lead' }, 'The answer form has closed.') : null,
       h('p', { class: 'honor' }, h('b', null, 'Play fair: '), 'no Googling, no asking Alexa or a chatbot, and no phoning a friend. Anyone caught getting outside help gets coal in their stocking, and Krampus will be paying a visit. 🎄'),
       h('label', { class: 'lab' }, 'Your name', nameIn),
       S.err ? h('p', { class: 'err', role: 'alert' }, S.err) : null,
@@ -319,8 +315,8 @@
       h('div', { class: 'eyebrow' }, 'Virtual Holiday Game Night'),
       h('h1', { class: 'title' }, 'That’s all', h('br'), 'of it'),
       h('p', { class: 'lead' }, locked()
-        ? 'The form is closed. Thanks for playing! Answers and winners will be announced ' + announceWhen() + '.'
-        : 'Your answers are saved, and you can change any of them while the form is open. Answers and winners will be announced ' + announceWhen() + '.'),
+        ? 'The form is closed. Thanks for playing!'
+        : 'Your answers are saved, and you can change any of them while the form is open.'),
       h('div', { class: 'rounds' }, S.data.rounds.map(function (r, i) {
         return roundRow(r, i, { click: function () { goRound(i); }, count: true });
       })),
