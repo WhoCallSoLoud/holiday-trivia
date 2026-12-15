@@ -44,12 +44,8 @@
     if (!S.cfg.deadline) return false;
     return Date.now() + S.skew >= new Date(S.cfg.deadline).getTime();
   }
-  function fmtDeadline() {
-    if (!S.cfg.deadline) return 'the deadline';
-    return new Date(S.cfg.deadline).toLocaleString(undefined, { weekday: 'long', month: 'long', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZoneName: 'short' });
-  }
   function fmtDate() { return S.cfg.gameDate || 'the night of the party'; }
-  function announceWhen() { return S.cfg.gameDate ? 'on ' + S.cfg.gameDate : 'after the deadline'; }
+  function announceWhen() { return S.cfg.gameDate ? 'on ' + S.cfg.gameDate : 'soon'; }
   function firstUnanswered() {
     for (var i = 0; i < S.steps.length; i++) if (!answered(S.steps[i].q)) return i;
     return 0;
@@ -119,7 +115,7 @@
         return roundRow(r, i, { click: function () { goRound(i); }, cur: i === ri, dim: i !== ri && st.done === 0, count: true });
       })),
       h('button', { class: 'btn printlink', type: 'button', onclick: printAnswers }, 'Save my answers (PDF)'),
-      h('div', { class: 'foot' }, locked() ? 'Answers are locked.' : 'Answers save as you go. Come back any time before ' + fmtDeadline() + '.'));
+      h('div', { class: 'foot' }, locked() ? 'Answers are locked.' : 'Answers save as you go. Come back any time.'));
   }
 
   function shell(color, solo, ri, kids) {
@@ -164,7 +160,7 @@
       h('h1', { class: 'title' }, 'Holiday', h('br'), 'Trivia'),
       h('p', { class: 'lead' }, isLocked
         ? 'The answer form has closed. Answers and winners will be announced ' + announceWhen() + '.'
-        : 'Answer at your own pace, any time before ' + fmtDeadline() + '. Answers and winners will be announced ' + announceWhen() + '.'),
+        : 'Answer at your own pace. Answers and winners will be announced ' + announceWhen() + '.'),
       h('p', { class: 'fmt' }, 'Six rounds and two bonus questions. Each question is worth 1 point, and the ½-point bonuses are marked. Bonus Question 2 is worth 5 points.'),
       h('p', { class: 'honor' }, h('b', null, 'Play fair: '), 'no Googling, no asking Alexa or a chatbot, and no phoning a friend. Anyone caught getting outside help gets coal in their stocking, and Krampus will be paying a visit. 🎄'),
       h('label', { class: 'lab' }, 'Your name', nameIn),
@@ -228,7 +224,7 @@
   function questionView() {
     var st = S.steps[S.idx], r = st.r, q = st.q, isLast = S.idx === S.steps.length - 1;
     var kids = [];
-    if (locked()) kids.push(h('p', { class: 'banner', role: 'status' }, 'The deadline has passed, so your answers are locked in. Thanks for playing!'));
+    if (locked()) kids.push(h('p', { class: 'banner', role: 'status' }, 'The form is closed, so your answers are locked in. Thanks for playing!'));
     kids.push(h('div', { class: 'qhead' },
       h('span', { class: 'pill', style: { '--rc': r.color, '--fg': r.fg } }, h('span', { class: 'n' }, r.number == null ? '+' : r.number), r.name),
       h('span', { class: 'qcount' }, stepWord(st) + ' ' + st.n + ' of ' + st.of)));
@@ -324,7 +320,7 @@
       h('h1', { class: 'title' }, 'That’s all', h('br'), 'of it'),
       h('p', { class: 'lead' }, locked()
         ? 'The form is closed. Thanks for playing! Answers and winners will be announced ' + announceWhen() + '.'
-        : 'Your answers are saved. You can change any of them until ' + fmtDeadline() + '. Answers and winners will be announced ' + announceWhen() + '.'),
+        : 'Your answers are saved, and you can change any of them while the form is open. Answers and winners will be announced ' + announceWhen() + '.'),
       h('div', { class: 'rounds' }, S.data.rounds.map(function (r, i) {
         return roundRow(r, i, { click: function () { goRound(i); }, count: true });
       })),
